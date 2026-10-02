@@ -1,0 +1,1 @@
+# aidmax-structurizr-cli-action
